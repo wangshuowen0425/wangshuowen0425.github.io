@@ -87,6 +87,10 @@ main,
   text-decoration: none;
 }
 
+.inline-link {
+  color: var(--gold);
+}
+
 .brand {
   font-family: "Cinzel", serif;
   font-size: 1rem;
@@ -224,6 +228,10 @@ main {
   margin-bottom: 2rem;
 }
 
+.split-catalog {
+  margin-top: 2.4rem;
+}
+
 .section-heading {
   margin-bottom: 1.2rem;
 }
@@ -294,10 +302,20 @@ blockquote {
   gap: 1rem;
 }
 
+.feature-columns {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1rem;
+}
+
 .entry {
   border-radius: 22px;
   padding: 1.2rem;
   min-height: 220px;
+}
+
+.tall-entry {
+  min-height: 280px;
 }
 
 .entry h3 {
@@ -315,6 +333,31 @@ blockquote {
 .entry p:nth-last-child(2) {
   color: var(--muted);
   line-height: 1.75;
+}
+
+.info-card {
+  border-radius: 22px;
+  padding: 1.3rem;
+}
+
+.resource-list {
+  margin: 1rem 0 0;
+  padding-left: 1.2rem;
+  line-height: 1.9;
+}
+
+.resource-list a {
+  color: var(--gold);
+}
+
+.section-note,
+.tiny-note {
+  color: var(--muted);
+  line-height: 1.8;
+}
+
+.tiny-note {
+  font-size: 0.92rem;
 }
 
 .accent-gold {
@@ -374,7 +417,8 @@ blockquote {
   .summary,
   .future,
   .featured,
-  .entry {
+  .entry,
+  .info-card {
     border-radius: 20px;
   }
 }
